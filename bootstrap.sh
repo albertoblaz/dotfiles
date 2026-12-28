@@ -359,6 +359,7 @@ CASKS=(
   spotify
   docker-desktop   # canonical token; `docker` is an alias for it
   dropbox
+  opencloud        # syncs a folder with the home server, over Tailscale
   tailscale-app    # canonical token; the `tailscale` formula is the CLI daemon
   rectangle        # window tiling manager
   telegram
