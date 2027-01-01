@@ -25,7 +25,7 @@ where no formula exists: **Claude Code**, **rtk**, **oh-my-zsh**.
 | Category | Tools |
 |----------|-------|
 | CLI tools | git, curl, vim, zsh, gh, jq, mise, pet, fzf, hcloud, btop (formulae) + `1password-cli` (`op`) — a **cask**, no formula of that name exists |
-| Apps (brew casks) | Ghostty, Claude Desktop, Logseq, 1Password, Zed, Google Chrome, Spotify, Docker Desktop, Dropbox, OpenCloud, Tailscale, Rectangle, Telegram, WhatsApp, ChatGPT |
+| Apps (brew casks) | Ghostty, Claude Desktop, Logseq, Obsidian, 1Password, Zed, Google Chrome, Spotify, Docker Desktop, Dropbox, OpenCloud, Tailscale, Rectangle, Telegram, WhatsApp, ChatGPT |
 | curl installers | oh-my-zsh, Claude Code, rtk |
 | Runtime manager | mise + a global Node (LTS) and **gws** (`@googleworkspace/cli`) |
 | git config | copies the repo's `git/.gitconfig` to `~/.gitconfig`, filling the email placeholder |

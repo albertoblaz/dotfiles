@@ -353,6 +353,7 @@ CASKS=(
   ghostty          # terminal
   claude           # Claude Desktop
   logseq
+  obsidian         # notes
   1password
   zed
   google-chrome
@@ -513,6 +514,7 @@ DOCK_APPS=(
   "/Applications/ChatGPT.app"
   "/Applications/Tailscale.app"
   "/Applications/Logseq.app"
+  "/Applications/Obsidian.app"
   "/Applications/1Password.app"
   "/Applications/Docker.app"
   "/Applications/Spotify.app"
